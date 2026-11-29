@@ -229,7 +229,7 @@ Optional sensitivity check for the cancellation decision: `python src/clean_reta
 | Anirudh Sarkar | 590025468 |https://github.com/Anirudhsarkar |
 | Devam Yadav | 590022492 | TODO |
 | Aniket Malik | 590024567 | https://github.com/MALIK87ANIKET |
-| Mansha | 590021940 | TODO |
+| Mansha Dhawan | 590021940 | (https://github.com/ManshaD1) |
 | Shatakshi | 590021766 | TODO |
 | Saisradha Das | 590029397 | TODO |
 | Pragati | 590028725 | TODO |
