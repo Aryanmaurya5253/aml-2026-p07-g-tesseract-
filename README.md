@@ -230,8 +230,8 @@ Optional sensitivity check for the cancellation decision: `python src/clean_reta
 | Devam Yadav | 590022492 | TODO |
 | Aniket Malik | 590024567 | https://github.com/MALIK87ANIKET |
 | Mansha | 590021940 | TODO |
-| Shatakshi | 590021766 | TODO |
-| Saisradha Das | 590029397 | TODO |
+| Shatakshi | 590021766 |[(https://github.com/shatakshic347) |
+| Saisradha Das |  590029397 | TODO |
 | Pragati | 590028725 | TODO |
 
 ## Contributions
