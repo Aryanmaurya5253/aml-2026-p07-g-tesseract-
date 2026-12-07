@@ -227,7 +227,7 @@ Optional sensitivity check for the cancellation decision: `python src/clean_reta
 |---|---:|---|
 | Aryan Kumar Maurya | 590022160 | (https://github.com/Aryanmaurya5253) |
 | Anirudh Sarkar | 590025468 |https://github.com/Anirudhsarkar |
-| Devam Yadav | 590022492 | TODO |
+| Devam Yadav | 590022492 | https://github.com/Devam0416 |
 | Aniket Malik | 590024567 | https://github.com/MALIK87ANIKET |
 | Mansha Dhawan | 590021940 | (https://github.com/ManshaD1) |
 | Shatakshi | 590021766 | TODO |
